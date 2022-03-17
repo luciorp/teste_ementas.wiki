@@ -10,7 +10,7 @@ Identificar as possibilidades de aplicação das diferentes técnicas de Intelig
 
 Implementar computacionalmente as diferentes técnicas de Inteligência Artificial estudadas, tanto através de programação como de utilização de aplicativos já existentes.
 
-Determinar ações de controle, procedimentos e rotinas de operação aplicáveis aos sistemas físicos abordados, tendo como ponto de partida os resultados fornecidos pela implementação das diferentes técnicas desenvolvidas.
+
 
 ## Conhecimentos
 
